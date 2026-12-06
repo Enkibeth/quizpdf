@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "stem": "Quelles propositions désignent des formats de fichier ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "PDF",
+          "correct": true
+        },
+        {
+          "id": "B",
+          "text": "JPG",
+          "correct": true
+        },
+        {
+          "id": "C",
+          "text": "Clavier",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "stem": "Quel animal est un mammifère ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pigeon",
+          "correct": false
+        },
+        {
+          "id": "B",
+          "text": "Le chat",
+          "correct": true
+        },
+        {
+          "id": "C",
+          "text": "Sardine",
+          "correct": false
+        }
+      ]
+    }
+  ]
+}
